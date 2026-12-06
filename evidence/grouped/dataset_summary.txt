@@ -1,0 +1,6 @@
+Raw rows: 1788
+Unique sensor signatures: 1081
+Signatures with conflicting labels: 123
+Shared signatures: 0
+Train rows: 1417
+Test rows: 371
