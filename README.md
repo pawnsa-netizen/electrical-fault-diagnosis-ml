@@ -1,4 +1,4 @@
-# Electrical Fault Diagnosis Lab
+# Electrical Fault Diagnosis with Machine Learning Lab
 
 A teaching assignment designed by Mahsa Panjehbashi for third-semester electrical engineering students in **Artificial Intelligence and Digital Transformation** at Amirkabir University of Technology, instructed by Prof. Farzaneh Abdollahi. Designed in December 2025.
 
